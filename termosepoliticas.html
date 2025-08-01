@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Termos e Politicas - ConectaComunidade</title>
+  <link rel="shortcut icon" href="img/Conecta.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <style>
+    :root {
+      --primary:#1ac8ce;
+      --secondary: #001f3f;
+      --dark: #000000;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #ffffff;
+      background: linear-gradient(-45deg, var(--primary), var(--secondary), var(--dark), var(--primary));
+      background-size: 400% 400%;
+      animation: gradientBG 20s ease infinite;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+      padding: 0;
+    }
+   
+
+    main {
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 15px 30px;
+      margin: 15px;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--secondary);
+      transform: translateY(-3px);
+    }
+
+    .btn i {
+      vertical-align: middle;
+    }
+
+    #particles-js {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      z-index: 0;
+    }
+
+    .footer {
+      background: #000;
+      color: #ccc;
+      padding: 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+    }
+
+
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lucida Bright", Georgia, serif;
+  background-color: #f5f5f5;
+  padding: 30px 20px;
+  color: #333;
+}
+
+/* Estilo das divs de informação */
+.info {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 28px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  /* Largura aumentada e centralizada */
+  max-width: 960px;
+  width: 95%;
+}
+
+.info:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: #222;
+}
+
+.info p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+  color: #070000;
+}
+
+.info strong {
+  font-weight: bold;
+  color: #111;
+  display: block;
+  margin: 16px 0 8px;
+}
+
+/* Responsivo para mobile */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .info {
+    padding: 20px 16px;
+  }
+
+  .info h2 {
+    font-size: 1.25rem;
+  }
+
+  .info p {
+    font-size: 0.95rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <div id="particles-js"></div>
+
+  <main>
+    <h1 data-aos="fade-down">Termos e Politicas</h1>
+    <h2 data-aos="zoom-in">Política transparente para um futuro conectado.</h2><br><br><br>
+
+    <button onclick="playClick(); location.href='index.html';" class="btn">
+      <i class="bi bi-journal-text me-2 fs-4"></i>Início
+      
+    </button>
+
+    <button onclick="playClick(); location.href='sobre.html';" class="btn">
+      <i class="bi bi-calendar-event me-2 fs-4"></i>Sobre Nós
+    </button>
+
+    <button onclick="playClick(); location.href='eventos.html';" class="btn">
+      <i class="bi bi-file-earmark-text me-2 fs-4"></i>Eventos
+    </button>
+
+    <button onclick="playClick(); location.href='trabalhe-conosco.html';" class="btn">
+      <i class="bi bi-lightbulb me-2 fs-4"></i>Trabalhe Conosco
+    </button>
+
+    <button onclick="playClick(); location.href='doar.html';" class="btn">
+      <i class="bi bi-journal me-2 fs-4"></i>Seja um Doador
+
+    
+    <button onclick="playClick(); location.href='propostas.html';" class="btn">
+      <i class="bi bi-calendar-event me-2 fs-4"></i>Propostas
+    
+  </button>
+
+  
+  <button onclick="playClick(); location.href='termosepoliticas.html';" class="btn">
+    <i class="bi bi-file-earmark-text me-2 fs-4"></i>Termos e Politícas 
+  
+</button>
+
+
+  
+  <button onclick="playClick(); location.href='biblioteca.html';" class="btn">
+    <i class="bi bi-lightbulb me-2 fs-4"></i>Biblioteca Online - IA
+  
+</button>
+
+<button onclick="playClick(); location.href='contato.html';" class="btn">
+  <i class="bi bi-journal-text me-2 fs-4"></i>Entre em Contato
+
+</button>
+
+
+  </main>
+
+  <div class="info">
+    <img src="img/banner7.png" alt="logo do projeto" width="900px" height="300px">
+  </div>
+
+    <!-- Propostas da ONG Conecta Comunidade -->
+<div class="info">
+  <h2>📜 Termos e Políticas </h2>
+  <p>Termos de Uso (para site ou plataformas digitais)
+    Objetivo do site: Informar, educar e conectar pessoas com projetos sociais.
+    
+    Acesso gratuito: O conteúdo é público e voltado para fins educativos e sociais.
+    
+    Restrições: Proibição de uso comercial sem autorização.
+    
+    Responsabilidade: A ONG não se responsabiliza por decisões tomadas com base em informações publicadas sem acompanhamento profissional.
+    
+    Uso de conteúdo: Reforçar que fotos, textos e materiais são de propriedade da ONG e não devem ser reproduzidos sem crédito/autorização.</p>
+</div>
+
+<div class="info">
+  
+    <h2>🔍 Coleta de Dados </h2>
+  <p> A Conecta Comunidade coleta dados pessoais de usuários apenas quando necessário para oferecer melhor atendimento e cumprir sua missão social de levar conhecimento, 
+    educação e oportunidades às comunidades.</p>
+</div>
+
+<div class="info">
+  <h2>📥 Quais dados podem ser coletados?</h2>
+  <p> Ao interagir com nossos projetos, podemos solicitar algumas informações como:
+    
+    Nome completo
+    
+    E-mail
+    
+    Telefone
+    
+    Data de nascimento
+    
+    Endereço
+    
+    Escolaridade ou área de interesse
+    
+    Informações socioeconômicas (quando relevante para programas específicos)</p>
+</div>
+
+<div class="info">
+  <h2> 📌 Por que coletamos esses dados?</h2>
+  <p>Coletamos esses dados com finalidades como:
+    
+    Inscrição em cursos, oficinas e eventos sociais
+    
+    Envio de newsletters, convites e conteúdos educativos
+    
+    Recebimento de candidaturas a programas ou oportunidades
+    
+    Contato direto para acompanhamento e orientação
+    
+    Geração de relatórios internos para entender melhor o público e melhorar nossos serviços
+    
+    Garantia de segurança em atividades com crianças e adolescentes, respeitando o Estatuto da Criança e do Adolescente</p>
+</div>
+
+<div class="info">
+  <h2>🔒 E a privacidade?</h2>
+  <p>  Seus dados nunca serão vendidos ou usados para fins comerciais.
+    
+    Eles são armazenados com segurança e acesso restrito apenas por membros autorizados da ONG.
+    
+    O usuário pode, a qualquer momento, solicitar a exclusão, alteração ou acesso às informações que temos sobre ele.
+
+</p>
+</div>
+
+<div class="info">
+  <h2>🤝 Política de Voluntariado</h2>
+  <p>Regras de participação: Compromisso com horários, conduta ética e respeito às diretrizes da ONG.
+    
+    Capacitação: Todos os voluntários recebem orientação sobre a missão, valores e atividades.
+    
+    Avaliação: Possibilidade de acompanhamento e feedback entre voluntários e coordenadores.</p>
+</div>
+
+<div class="info">
+  <h2>⚖️ Código de Conduta</h2>
+  <p> Valores fundamentais: Solidariedade, respeito, ética, escuta ativa e compromisso com a transformação social.
+    
+    Comportamentos esperados: Empatia, não discriminação, responsabilidade social.
+    
+    Consequências: Medidas cabíveis em caso de conduta incompatível com os princípios da ONG.</p>
+</div>
+
+<div class="info">
+  <h2>👥 Política de Parcerias e Doações</h2>
+  <p> Critérios de parceria: Aceitação de parcerias com empresas e instituições alinhadas com os princípios da ONG.
+    
+    Transparência: Relatórios públicos sobre o uso de recursos doados e os impactos gerados.
+    
+    Reconhecimento: Agradecimento e visibilidade a parceiros que contribuam de forma ética e responsável.</p>
+</div>
+
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    AOS.init({ once: true });
+
+    particlesJS("particles-js", {
+      "particles": {
+        "number": { "value": 60 },
+        "color": { "value": "#ffffff" },
+        "size": { "value": 2 },
+        "move": { "speed": 1 },
+        "line_linked": { "enable": true, "color": "#ffffff" }
+      }
+    });
+
+    function playClick() {
+      const audio = new Audio('click.mp3'); // Adicione o arquivo na mesma pasta
+      audio.play();
+    }
+  </script>
+
+</body>
+</html>

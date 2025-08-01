@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ConectaComunidade</title>
+  <link rel="shortcut icon" href="img/Conecta.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <style>
+    :root {
+      --primary:#1ac8ce;
+      --secondary: #001f3f;
+      --dark: #000000;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #ffffff;
+      background: linear-gradient(-45deg, var(--primary), var(--secondary), var(--dark), var(--primary));
+      background-size: 400% 400%;
+      animation: gradientBG 20s ease infinite;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+      padding: 0;
+    }
+   
+
+    main {
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 15px 30px;
+      margin: 15px;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--secondary);
+      transform: translateY(-3px);
+    }
+
+    .btn i {
+      vertical-align: middle;
+    }
+
+    #particles-js {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      z-index: 0;
+    }
+
+    .footer {
+      background: #000;
+      color: #ccc;
+      padding: 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+    }
+
+
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lucida Bright", Georgia, serif;
+  background-color: #f5f5f5;
+  padding: 30px 20px;
+  color: #333;
+}
+
+/* Estilo das divs de informação */
+.info {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 28px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  /* Largura aumentada e centralizada */
+  max-width: 960px;
+  width: 95%;
+}
+
+.info:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: #222;
+}
+
+.info p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+  color: #070000;
+}
+
+.info strong {
+  font-weight: bold;
+  color: #111;
+  display: block;
+  margin: 16px 0 8px;
+}
+
+/* Responsivo para mobile */
+@media (max-width: 600px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .info {
+    padding: 20px 16px;
+  }
+
+  .info h2 {
+    font-size: 1.25rem;
+  }
+
+  .info p {
+    font-size: 0.95rem;
+  }
+}
+
+.card {
+  width: 300px;
+  padding: 20px;
+  background: #fff;
+  border: 6px solid #000;
+  box-shadow: 12px 12px 0 #000;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+
+.card:hover {
+  transform: translate(-5px, -5px);
+  box-shadow: 17px 17px 0 #000;
+}
+
+.card__title {
+  font-size: 32px;
+  font-weight: 900;
+  color: #000;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+}
+
+.card__title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 90%;
+  height: 3px;
+  background-color: #000;
+  transform: translateX(-100%);
+  transition: transform 0.3s;
+}
+
+.card:hover .card__title::after {
+  transform: translateX(0);
+}
+
+.card__content {
+  font-size: 16px;
+  line-height: 1.4;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.card__form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card__form input {
+  padding: 10px;
+  border: 3px solid #000;
+  font-size: 16px;
+  font-family: inherit;
+  transition: transform 0.3s;
+  width: calc(100% - 26px); /* Adjust for padding and border */
+}
+
+.card__form input:focus {
+  outline: none;
+  transform: scale(1.05);
+  background-color: #000;
+  color: #ffffff;
+}
+
+.card__button {
+  border: 3px solid #000;
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  font-size: 18px;
+  left: 20%;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s;
+  width: 50%;
+  height: 100%;
+}
+
+.card__button::before {
+  content: "Obrigada!";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 105%;
+  background-color: #5ad641;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateY(100%);
+  transition: transform 0.3s;
+  
+}
+
+.card__button:hover::before {
+  transform: translateY(0);
+}
+
+.card__button:active {
+  transform: scale(0.95);
+}
+
+@keyframes glitch {
+  0% {
+    transform: translate(2px, 2px);
+  }
+  25% {
+    transform: translate(-2px, -2px);
+  }
+  50% {
+    transform: translate(-2px, 2px);
+  }
+  75% {
+    transform: translate(2px, -2px);
+  }
+  100% {
+    transform: translate(2px, 2px);
+  }
+}
+
+.glitch {
+  animation: glitch 0.3s infinite;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+
+  </style>
+</head>
+<body>
+
+  <div id="particles-js"></div>
+
+  <main>
+    <h1 data-aos="fade-down">Doe para o ConectaComunidade</h1>
+    <h2 data-aos="zoom-in">Doe esperança, conecte vidas.</h2><br><br><br>
+
+    <button onclick="playClick(); location.href='index.html';" class="btn">
+      <i class="bi bi-journal-text me-2 fs-4"></i>Início
+      
+    </button>
+
+    <button onclick="playClick(); location.href='sobre.html';" class="btn">
+      <i class="bi bi-calendar-event me-2 fs-4"></i>Sobre Nós
+    </button>
+
+    <button onclick="playClick(); location.href='eventos.html';" class="btn">
+      <i class="bi bi-file-earmark-text me-2 fs-4"></i>Eventos
+    </button>
+
+    <button onclick="playClick(); location.href='trabalhe-conosco.html';" class="btn">
+      <i class="bi bi-lightbulb me-2 fs-4"></i>Trabalhe Conosco
+    </button>
+
+    <button onclick="playClick(); location.href='doar.html';" class="btn">
+      <i class="bi bi-journal me-2 fs-4"></i>Seja um Doador
+
+    
+    <button onclick="playClick(); location.href='propostas.html';" class="btn">
+      <i class="bi bi-calendar-event me-2 fs-4"></i>Propostas
+    
+  </button>
+
+  
+  <button onclick="playClick(); location.href='termosepoliticas.html';" class="btn">
+    <i class="bi bi-file-earmark-text me-2 fs-4"></i>Termos e Politícas 
+  
+</button>
+
+
+  
+  <button onclick="playClick(); location.href='biblioteca.html';" class="btn">
+    <i class="bi bi-lightbulb me-2 fs-4"></i>Biblioteca Online - IA
+  
+</button>
+
+<button onclick="playClick(); location.href='contato.html';" class="btn">
+  <i class="bi bi-journal-text me-2 fs-4"></i>Entre em Contato
+
+</button>
+
+
+  </main>
+
+  <div class="info">
+    <img src="img/banner5.png" alt="logo do projeto" width="900px" height="300px">
+  </div>
+
+
+     <div class="info">
+    <h2>Transforme sua solidariedade em ação.</h2>
+    <p>No ConectaComunidade, cada doação representa muito mais do que um valor financeiro — ela representa um gesto de empatia, amor e esperança. Vivemos em um país onde milhares de pessoas ainda enfrentam 
+      desafios diários como fome, falta de acesso à educação, ausência de oportunidades e vulnerabilidade social.</p>
+
+    <p>Nosso papel é conectar quem quer ajudar com quem realmente precisa de apoio. Por isso, criamos um ambiente seguro, transparente e acessível para que pessoas como você possam ser agentes de transformação.</p>
+    
+  </div>
+
+  <div class="info">
+    <img src="img/img7.jpeg" alt="logo do projeto" width="900px" height="500px">
+  </div>
+
+  <div class="info">
+    <h2>Ao doar, você:</h2>
+    <strong>>Ajuda a manter projetos comunitários ativos;</strong>
+
+    <strong>>Recursos para eventos sociais, oficinas, rodas de conversa, mutirões e feiras solidárias;</strong>
+    
+    <strong>>Com alimentos, roupas, materiais escolares e apoio psicológico para famílias em situação de risco;</strong>
+    
+    <strong>>Fortalece ONGs e iniciativas locais que atuam diretamente nas comunidades.</strong>
+    <br><p>Toda doação, independente do valor, carrega um impacto imenso. E, juntos, conseguimos ir ainda mais longe.</p>
+  </div>
+
+
+  <div class="info">
+    <p>Você pode doar uma vez, fazer doações recorrentes, ou ainda mobilizar sua rede para ajudar. O importante é participar. Aqui, cada gesto importa.</p>
+
+    <p>Vamos juntos espalhar cuidado, dignidade e oportunidades. Porque onde há conexão, há transformação.</p>
+    
+      </div>
+
+      <div class="container">
+        <div class="card">
+          <span class="card__title">Doações</span>
+          <p class="card__content">Para doar sem fins específicos, doe neste espaço.</p>
+          <form class="card__form">
+            <input required type="text" placeholder="R$" />
+            <button class="card__button">Doar</button>
+          </form>
+        </div>
+      
+        <div class="card">
+          <span class="card__title">Alimentos</span>
+          <p class="card__content">Doe alimentos não perecíveis para famílias carentes.</p>
+          <form class="card__form">
+            <input required type="text" placeholder="R$" />
+            <button class="card__button">Doar</button>
+          </form>
+        </div>
+      
+        <div class="card">
+          <span class="card__title">Materiais</span>
+          <p class="card__content">Ajude com materiais escolares, roupas ou higiene.</p>
+          <form class="card__form">
+            <input required type="text" placeholder="R$" />
+            <button class="card__button">Doar</button>
+          </form>
+        </div>
+      </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 ConectaComunidade.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    AOS.init({ once: true });
+
+    particlesJS("particles-js", {
+      "particles": {
+        "number": { "value": 60 },
+        "color": { "value": "#ffffff" },
+        "size": { "value": 2 },
+        "move": { "speed": 1 },
+        "line_linked": { "enable": true, "color": "#ffffff" }
+      }
+    });
+
+    function playClick() {
+      const audio = new Audio('click.mp3'); // Adicione o arquivo na mesma pasta
+      audio.play();
+    }
+  </script>
+
+</body>
+</html>
